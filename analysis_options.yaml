@@ -1,3 +1,7 @@
 analyzer:
   exclude:
     - _pendiente/**
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
